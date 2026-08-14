@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabor & Arte | Restaurante</title>
+    <style>
+        /* --- ESTILOS GENERALES --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #fcfbfa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* --- BARRA DE NAVEGACIÓN --- */
+        header {
+            background-color: #1a1a1a;
+            color: #fff;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            color: #ff9f1c;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        .nav-menu a:hover {
+            color: #ff9f1c;
+            transition: 0.3s;
+        }
+
+        /* --- SECCIÓN HERO (INICIO) --- */
+        #inicio {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                        url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+            height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        #inicio h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        #inicio p {
+            font-size: 20px;
+            margin-bottom: 20px;
+            font-weight: 300;
+        }
+
+        .btn {
+            background-color: #ff9f1c;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #ffbf69;
+        }
+
+        /* --- CONTENEDOR PRINCIPAL --- */
+        .container {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background-color: #ff9f1c;
+            margin: 10px auto 0;
+        }
+
+        /* --- SECCIÓN MENÚ --- */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .menu-item {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .menu-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .menu-info {
+            padding: 20px;
+        }
+
+        .menu-info h3 {
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .price {
+            color: #ff9f1c;
+        }
+
+        /* --- SECCIÓN CONTACTO --- */
+        .contacto-flex {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            justify-content: space-between;
+        }
+
+        .contacto-info {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .contacto-info h3 {
+            margin-bottom: 15px;
+        }
+
+        .contacto-info p {
+            margin-bottom: 10px;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: #1a1a1a;
+            color: #888;
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px;
+            font-size: 14px;
+        }
+
+        /* --- RESPONSIVO --- */
+        @media (max-width: 768px) {
+            .nav-container {
+                flex-direction: column;
+                gap: 15px;
+            }
+            #inicio h1 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">SABOR & ARTE</div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#menu">Menú</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="inicio">
+        <h1>Experiencias Gastronómicas Únicas</h1>
+        <p>Platillos creados con pasión e ingredientes locales de la más alta calidad.</p>
+        <a href="#menu" class="btn">Ver Menú</a>
+    </section>
+
+    <section id="menu" class="container">
+        <h2 class="section-title">Nuestro Menú</h2>
+        <div class="menu-grid">
+            
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=500&q=80" alt="Pizza" class="menu-img">
+                <div class="menu-info">
+                    <h3><span>Pizza Artesanal</span> <span class="price">$180</span></h3>
+                    <p>Masa madre, salsa de tomate de la casa, mozzarella fresca y albahaca del huerto.</p>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=500&q=80" alt="Ensalada" class="menu-img">
+                <div class="menu-info">
+                    <h3><span>Ensalada Premium</span> <span class="price">$140</span></h3>
+                    <p>Mix de lechugas orgánicas, aguacate, queso de cabra, nueces y aderezo de miel y mostaza.</p>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=80" alt="Corte de carne" class="menu-img">
+                <div class="menu-info">
+                    <h3><span>Corte de la Casa</span> <span class="price">$320</span></h3>
+                    <p>300g de jugoso rib eye premium, cocinado a la leña, acompañado de vegetales asados.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <hr style="border: 0; height: 1px; background: #eee; max-width: 1200px; margin: 0 auto;">
+
+    <section id="contacto" class="container">
+        <h2 class="section-title">Encuéntranos</h2>
+        <div class="contacto-flex">
+            <div class="contacto-info">
+                <h3>Horarios de Atención</h3>
+                <p><strong>Lunes a Sábado:</strong> 1:00 PM - 11:00 PM</p>
+                <p><strong>Domingos:</strong> 1:00 PM - 8:00 PM</p>
+            </div>
+            <div class="contacto-info">
+                <h3>Ubicación y Reservas</h3>
+                <p>📍 Av. Principal #123, Centro Histórico</p>
+                <p>📞 Teléfono: (55) 1234-5678</p>
+                <p>✉️ Email: hola@saboryarte.com</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Sabor & Arte. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
